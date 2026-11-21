@@ -1,4 +1,4 @@
-// Integrante: Silvio Lopes.
+// Integrante: Silvio Lopes e João Pedro Cordoba Rodrigues.
 // TP6 — App de Consulta de Receitas. Sem armazenamento local.
 import 'dart:async';
 
